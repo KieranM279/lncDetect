@@ -54,4 +54,4 @@ graph TD;
 ```
 
 
-<img src="https://github.com/KieranM279/lncDetect/blob/main/images/pre-sep.png" width="100">
+<img src="https://github.com/KieranM279/lncDetect/blob/main/images/pre-sep.png" width="500">
