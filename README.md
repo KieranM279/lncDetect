@@ -52,4 +52,6 @@ graph TD;
     style SAMTOOLS stroke-width:2px,rx:5
 
 ```
-![](images/pre-sep.png?raw=true)
+![](https://github.com/KieranM279/lncDetect/blob/main/images/pre-sep.png)
+
+<img src="https://github.com/KieranM279/lncDetect/blob/main/images/pre-sep.png" width="48">
