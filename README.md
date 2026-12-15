@@ -52,6 +52,6 @@ graph TD;
     style SAMTOOLS stroke-width:2px,rx:5
 
 ```
-![](https://github.com/KieranM279/lncDetect/blob/main/images/pre-sep.png)
 
-<img src="https://github.com/KieranM279/lncDetect/blob/main/images/pre-sep.png" width="48">
+
+<img src="https://github.com/KieranM279/lncDetect/blob/main/images/pre-sep.png" width="100">
