@@ -31,7 +31,7 @@ samtools fastq \
 
 ```mermaid
 graph TD;
-    Z((&lt;img src&#61;&#39;https://raw.githubusercontent.com/KieranM279/lncDetect/main/images/pre-sep.png&#39; width&#61;&#39;desired_width&#39; /&gt;)) --> A;
+    Z["Problem FASTQ %GC distribution"]-->A;
     subgraph BOWTIE["Bowtie2 alignment"]
     A["FASTQ files"]-->B["Binary alignment file (BAM)"];
     C["gencode.v49.lncRNA_transcripts.fa"]-->B;
@@ -42,10 +42,10 @@ graph TD;
     D-->F["Lnc FASTQ"];
     E-->G["Non-Lnc FASTQ"];
     end
-    G-->I[Non-lncRNA GC distribution<br/><img src='https://raw.githubusercontent.com/KieranM279/lncDetect/main/images/nonlnc.png' width='200'>];
+    G-->I[Non-lncRNA %GC distribution];
 
 
-    F-->H[Non-lncRNA GC distribution<br/><img src='https://raw.githubusercontent.com/KieranM279/lncDetect/main/images/nonlnc.png' width='200'>];
+    F-->H[lncRNA %GC distribution];
 
 
     style BOWTIE stroke-width:2px,rx:5
