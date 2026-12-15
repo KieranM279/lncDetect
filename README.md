@@ -39,7 +39,7 @@ graph TD;
 
 ## Output structure
 ```
-detectLnc/
+lncDetect/
 ├── indexed_genome/
 │   └── gencode_lncRNA.*
 ├── bowtie_output/
@@ -55,8 +55,9 @@ detectLnc/
 
 ```
 
-<img src="https://github.com/KieranM279/lncDetect/blob/main/images/pre-sep.png" width="500">
-
+<img src="https://github.com/KieranM279/lncDetect/blob/main/images/pre-sep.png" width="300">
+<img src="https://github.com/KieranM279/lncDetect/blob/main/images/nonlnc.png.png" width="300">
+<img src="https://github.com/KieranM279/lncDetect/blob/main/images/lnc.png" width="300">
 
 
 ```shell

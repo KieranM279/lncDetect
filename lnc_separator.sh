@@ -1,6 +1,3 @@
-cd /home/kman/detectLnc
-
-
 #!/bin/bash
 
 while getopts "f:t:" opt; do
@@ -21,6 +18,7 @@ done
 echo "Genome file: $genome"
 echo "Number of cores: $threads"
 
+cd "$(dirname "$0")"
 
 # Generate the indexed dataset
 echo "Indexing the genome..."
