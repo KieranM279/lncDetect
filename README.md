@@ -31,7 +31,7 @@ samtools fastq \
 
 ```mermaid
 graph TD;
-    Z[FASTQ GC distribution<br/><img src='https://raw.githubusercontent.com/KieranM279/lncDetect/main/images/pre-sep.png' width='200'>] --> A;
+    Z((&lt;img src&#61;&#39;https://raw.githubusercontent.com/KieranM279/lncDetect/main/images/pre-sep.png&#39; width&#61;&#39;desired_width&#39; /&gt;)) --> A;
     subgraph BOWTIE["Bowtie2 alignment"]
     A["FASTQ files"]-->B["Binary alignment file (BAM)"];
     C["gencode.v49.lncRNA_transcripts.fa"]-->B;
