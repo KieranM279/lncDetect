@@ -31,7 +31,7 @@ samtools fastq \
 
 ```mermaid
 graph TD;
-    Z@{ img: "https://github.com/KieranM279/lncDetect/blob/main/images/pre-sep.png", label: "FASTQ GC distribution", pos: "b", h: 160, constraint: "on" } -->A;
+    Z["FASTQ GC distribution<br/><img src='https://raw.githubusercontent.com/KieranM279/lncDetect/main/images/pre-sep.png' width='200'>"] --> A;
     subgraph BOWTIE["Bowtie2 alignment"]
     A["FASTQ files"]-->B["Binary alignment file (BAM)"];
     C["gencode.v49.lncRNA_transcripts.fa"]-->B;
@@ -42,9 +42,11 @@ graph TD;
     D-->F["Lnc FASTQ"];
     E-->G["Non-Lnc FASTQ"];
     end
-    G-->I@{ img: "https://github.com/KieranM279/lncDetect/blob/main/images/nonlnc.png", label: "Non-LncRNA GC distribution", pos: "b", h: 160, constraint: "on" };
+    G-->I["Non-lncRNA GC distribution<br/><img src='https://raw.githubusercontent.com/KieranM279/lncDetect/main/images/nonlnc.png' width='200'>"];
 
-    F-->H@{ img: "https://github.com/KieranM279/lncDetect/blob/main/images/lnc.png", label: "LncRNA GC distribution", pos: "b", h: 160, constraint: "on" };
+
+    F-->H["Non-lncRNA GC distribution<br/><img src='https://raw.githubusercontent.com/KieranM279/lncDetect/main/images/nonlnc.png' width='200'>"];
+
 
     style BOWTIE stroke-width:2px,rx:5
     style SAMTOOLS stroke-width:2px,rx:5
