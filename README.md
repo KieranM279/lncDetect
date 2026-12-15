@@ -52,4 +52,4 @@ graph TD;
     style SAMTOOLS stroke-width:2px,rx:5
 
 ```
-
+![](images/pre-sep.png?raw=true)
