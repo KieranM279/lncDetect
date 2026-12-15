@@ -1,9 +1,30 @@
 cd /home/kman/detectLnc
 
 
+#!/bin/bash
+
+while getopts "f:t:" opt; do
+    case "$opt" in
+        f) genome="$OPTARG" ;;
+        t) threads="$OPTARG" ;;
+        \?)
+            echo "Invalid option: -$OPTARG"
+            exit 1
+            ;;
+        :)
+            echo "Option -$OPTARG requires an argument"
+            exit 1
+            ;;
+    esac
+done
+
+echo "Genome file: $genome"
+echo "Number of cores: $threads"
+
+
 # Generate the indexed dataset
 echo "Indexing the genome..."
-bowtie2-build gencode.v49.lncRNA_transcripts.fa gencode_lncRNA
+bowtie2-build "$genome" gencode_lncRNA
 
 # Make the directory for the genome and move nonsense to it
 mkdir indexed_genome
@@ -26,7 +47,7 @@ bowtie2 -x ../indexed_genome/gencode_lncRNA \
   -1 ${prefix}_1.fq.gz \
   -2 ${prefix}_2.fq.gz \
   --very-sensitive \
-  -p 32 \
+  -p "$threads" \
   | samtools view -b -o ../bowtie_output/${prefix}.bam
 
 done
