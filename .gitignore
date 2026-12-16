@@ -1,0 +1,20 @@
+
+# Large reference genome / transcript files
+*.fa
+*.fasta
+*.fna
+*.fas
+
+# Compressed FASTA files
+*.fa.gz
+*.fasta.gz
+*.fna.gz
+
+
+*.fq
+*.fq.gz
+
+*.fastq
+*.fastq.gz
+
+*.bam
