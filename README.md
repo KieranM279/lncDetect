@@ -3,7 +3,7 @@
 
 ## Usage
 ```shell
-bash lnc_separator.sh -f gencode.v49.lncRNA_transcripts.fa -t 4
+bash lnc_separator.sh -i fastq_files/ -f gencode.v49.lncRNA_transcripts.fa -t 4
 ```
 ## Dependencies
 - bowtie2
@@ -36,6 +36,12 @@ graph TD;
 ```
 
 
+## Resulting %GC ditributions
+
+| FASTQ %GC distribution | non-lncRNA FASTQ %GC distribution | lncRNA FASTQ %GC distribution |
+| --- | --- | -- |
+| <img src="https://github.com/KieranM279/lncDetect/blob/main/images/pre-sep.png" width="300"> | <img src="https://github.com/KieranM279/lncDetect/blob/main/images/nonlnc.png" width="300"> | <img src="https://github.com/KieranM279/lncDetect/blob/main/images/lnc.png" width="300"> |
+
 
 ## Output structure
 ```
@@ -54,16 +60,6 @@ lncDetect/
     └── ...
 
 ```
-
-| FASTQ %GC distribution | non-lncRNA FASTQ %GC distribution | lncRNA FASTQ %GC distribution |
-| --- | --- | -- |
-| <img src="https://github.com/KieranM279/lncDetect/blob/main/images/pre-sep.png" width="300"> | <img src="https://github.com/KieranM279/lncDetect/blob/main/images/nonlnc.png" width="300"> | <img src="https://github.com/KieranM279/lncDetect/blob/main/images/lnc.png" width="300"> |
-
-
-<img src="https://github.com/KieranM279/lncDetect/blob/main/images/pre-sep.png" width="300">
-<img src="https://github.com/KieranM279/lncDetect/blob/main/images/nonlnc.png" width="300">
-<img src="https://github.com/KieranM279/lncDetect/blob/main/images/lnc.png" width="300">
-
 
 ```shell
 bowtie2 -x ../indexed_genome/gencode_lncRNA \

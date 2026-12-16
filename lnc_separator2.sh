@@ -1,9 +1,10 @@
 #!/bin/bash
 
-while getopts "f:t:" opt; do
+while getopts "f:t:i:" opt; do
     case "$opt" in
         f) genome="$OPTARG" ;;
         t) threads="$OPTARG" ;;
+        i) input_dir="$OPTARG" ;;
         \?)
             echo "Invalid option: -$OPTARG"
             exit 1
@@ -15,8 +16,16 @@ while getopts "f:t:" opt; do
     esac
 done
 
-echo "Genome file: $genome"
-echo "Number of cores: $threads"
+# Check input directory
+if [[ ! -d "$input_dir" ]]; then
+    echo "Error: Input directory does not exist: $input_dir"
+    exit 1
+fi
+
+echo "Genome: $genome"
+echo "Threads: $threads"
+echo "Input directory: $input_dir"
+
 
 cd "$(dirname "$0")"
 
@@ -32,7 +41,7 @@ mv *.bt2 indexed_genome
 mkdir -p bowtie_output
 
 # Move to the file with the FASTQ files
-cd ./fastq_files
+cd "$input_dir"
 
 
 # Align each one to the genome
